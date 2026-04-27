@@ -1,0 +1,13 @@
+[project]
+name = "mujoco-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ikpy>=3.4.2",
+    "imageio>=2.37.3",
+    "matplotlib>=3.10.8",
+    "mujoco>=3.4.0",
+    "transforms3d>=0.4.2",
+]

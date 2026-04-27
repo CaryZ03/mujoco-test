@@ -1,0 +1,52 @@
+{
+    "sellerBankAccountInfo": "",
+    "purchaserBankAccountInfo": "",
+    "sellerName": "北京顺电家电销售有限公司",
+    "invoiceTax": "2015.57",
+    "passwordArea": "",
+    "title": "电子发票(增值税专用发票)",
+    "printedInvoiceNumber": "",
+    "totalAmountInWords": "壹万柒仟伍佰贰拾圆整",
+    "invoiceNumber": "25112000000282326419",
+    "invoiceType": "数电专用发票",
+    "invoiceDetails": [
+        {
+            "unitPrice": "6548.67333333333",
+            "taxRate": "13%",
+            "itemName": "*移动通信设备*168831oMCAA4CH/A(星光色)iPadAir11英寸512GB-M3",
+            "unit": "个",
+            "amount": "19646.02",
+            "quantity": "3",
+            "specification": "MCAA4CH/A",
+            "tax": "2553.98"
+        },
+        {
+            "unitPrice": "",
+            "taxRate": "13%",
+            "itemName": "*移动通信设备*168831oMCAA4CH/A(星光色)iPadAir11英寸512GB-M3",
+            "unit": "",
+            "amount": "-4141.59",
+            "quantity": "",
+            "specification": "",
+            "tax": "-538.41"
+        }
+    ],
+    "purchaserContactInfo": "",
+    "formType": "",
+    "machineCode": "",
+    "specialTag": "",
+    "printedInvoiceCode": "",
+    "drawer": "黄师",
+    "reviewer": "",
+    "invoiceDate": "2025年12月15日",
+    "purchaserTaxNumber": "91110102053619253F",
+    "invoiceCode": "",
+    "purchaserName": "北京众联享付科技股份有限公司",
+    "checkCode": "",
+    "totalAmount": "17520.00",
+    "sellerContactInfo": "",
+    "invoiceAmountPreTax": "15504.43",
+    "recipient": "",
+    "sellerTaxNumber": "91110105MAE0W53Q2J",
+    "remarks": "11月物业券"
+}

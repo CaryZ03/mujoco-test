@@ -1,0 +1,146 @@
+<mujoco model="spherical_ball_arena">
+  <compiler angle="radian"/>
+  <option timestep="0.005" gravity="0 0 -9.81" iterations="50"/>
+
+  <visual>
+    <global offwidth="800" offheight="600"/>
+    <headlight ambient="0.35 0.35 0.35" diffuse="0.75 0.75 0.75" specular="0.15 0.15 0.15"/>
+  </visual>
+
+  <default>
+    <joint damping="0.2"/>
+    <default class="ball">
+      <geom
+        type="sphere"
+        size="0.055"
+        density="450"
+        friction="0.6 0.01 0.001"
+        solref="0.01 1"
+        solimp="0.9 0.95 0.001"/>
+    </default>
+    <default class="cage_wall">
+      <geom
+        type="box"
+        rgba="0.72 0.88 0.96 0.05"
+        friction="0.7 0.02 0.002"
+        solref="0.005 1"
+        solimp="0.95 0.99 0.001"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <light name="sun" pos="0 0 7" dir="0 0 -1" directional="true" diffuse="0.95 0.95 0.95"/>
+
+    <body name="scene_anchor" pos="0 0 1.45"/>
+
+    <camera
+      name="diag_cam"
+      mode="targetbody"
+      target="scene_anchor"
+      pos="3.6 -3.2 4.0"
+      fovy="42"/>
+
+    <camera
+      name="top_cam"
+      mode="targetbody"
+      target="scene_anchor"
+      pos="0 0 5.4"
+      fovy="34"/>
+
+    <camera
+      name="side_cam"
+      mode="targetbody"
+      target="scene_anchor"
+      pos="0 -4.6 1.9"
+      fovy="40"/>
+
+    <geom
+      name="shell_visual"
+      type="sphere"
+      pos="0 0 1.45"
+      size="1.72"
+      rgba="0.56 0.78 0.94 0.12"
+      contype="0"
+      conaffinity="0"/>
+
+    <geom name="cage_left" class="cage_wall" pos="-1.55 0 1.45" size="0.04 1.50 1.50"/>
+    <geom name="cage_right" class="cage_wall" pos="1.55 0 1.45" size="0.04 1.50 1.50"/>
+    <geom name="cage_back" class="cage_wall" pos="0 -1.55 1.45" size="1.50 0.04 1.50"/>
+    <geom name="cage_front" class="cage_wall" pos="0 1.55 1.45" size="1.50 0.04 1.50"/>
+    <geom name="cage_bottom" class="cage_wall" pos="0 0 -0.04" size="1.50 1.50 0.04"/>
+    <geom name="cage_top" class="cage_wall" pos="0 0 2.94" size="1.50 1.50 0.04"/>
+
+    <body name="control_ball_red" pos="-0.7 -0.35 2.25">
+      <joint name="control_ball_red_x" type="slide" axis="1 0 0"/>
+      <joint name="control_ball_red_y" type="slide" axis="0 1 0"/>
+      <joint name="control_ball_red_z" type="slide" axis="0 0 1"/>
+      <joint name="control_ball_red_yaw" type="hinge" axis="0 0 1"/>
+      <geom name="control_ball_red_geom" class="ball" rgba="0.9 0.24 0.24 1"/>
+    </body>
+
+    <body name="control_ball_green" pos="0.0 0.2 2.35">
+      <joint name="control_ball_green_x" type="slide" axis="1 0 0"/>
+      <joint name="control_ball_green_y" type="slide" axis="0 1 0"/>
+      <joint name="control_ball_green_z" type="slide" axis="0 0 1"/>
+      <joint name="control_ball_green_yaw" type="hinge" axis="0 0 1"/>
+      <geom name="control_ball_green_geom" class="ball" rgba="0.26 0.78 0.36 1"/>
+    </body>
+
+    <body name="control_ball_blue" pos="0.72 -0.15 2.18">
+      <joint name="control_ball_blue_x" type="slide" axis="1 0 0"/>
+      <joint name="control_ball_blue_y" type="slide" axis="0 1 0"/>
+      <joint name="control_ball_blue_z" type="slide" axis="0 0 1"/>
+      <joint name="control_ball_blue_yaw" type="hinge" axis="0 0 1"/>
+      <geom name="control_ball_blue_geom" class="ball" rgba="0.24 0.46 0.92 1"/>
+    </body>
+
+    <body name="ball_01" pos="-0.95 -0.8 2.55">
+      <freejoint/>
+      <geom name="ball_01_geom" class="ball" rgba="0.95 0.63 0.27 1"/>
+    </body>
+    <body name="ball_02" pos="-0.45 -0.95 2.25">
+      <freejoint/>
+      <geom name="ball_02_geom" class="ball" rgba="0.95 0.84 0.3 1"/>
+    </body>
+    <body name="ball_03" pos="0.35 -0.85 2.6">
+      <freejoint/>
+      <geom name="ball_03_geom" class="ball" rgba="0.89 0.35 0.67 1"/>
+    </body>
+    <body name="ball_04" pos="0.95 -0.72 2.38">
+      <freejoint/>
+      <geom name="ball_04_geom" class="ball" rgba="0.6 0.35 0.92 1"/>
+    </body>
+    <body name="ball_05" pos="-1.0 -0.05 2.1">
+      <freejoint/>
+      <geom name="ball_05_geom" class="ball" rgba="0.28 0.78 0.76 1"/>
+    </body>
+    <body name="ball_06" pos="-0.35 -0.05 2.72">
+      <freejoint/>
+      <geom name="ball_06_geom" class="ball" rgba="0.25 0.62 0.9 1"/>
+    </body>
+    <body name="ball_07" pos="0.48 0.0 2.52">
+      <freejoint/>
+      <geom name="ball_07_geom" class="ball" rgba="0.91 0.45 0.4 1"/>
+    </body>
+    <body name="ball_08" pos="1.02 0.02 2.24">
+      <freejoint/>
+      <geom name="ball_08_geom" class="ball" rgba="0.82 0.91 0.34 1"/>
+    </body>
+    <body name="ball_09" pos="-0.88 0.78 2.65">
+      <freejoint/>
+      <geom name="ball_09_geom" class="ball" rgba="0.3 0.86 0.52 1"/>
+    </body>
+    <body name="ball_10" pos="-0.18 0.88 2.32">
+      <freejoint/>
+      <geom name="ball_10_geom" class="ball" rgba="0.22 0.84 0.87 1"/>
+    </body>
+    <body name="ball_11" pos="0.44 0.92 2.58">
+      <freejoint/>
+      <geom name="ball_11_geom" class="ball" rgba="0.92 0.58 0.78 1"/>
+    </body>
+    <body name="ball_12" pos="0.98 0.7 2.28">
+      <freejoint/>
+      <geom name="ball_12_geom" class="ball" rgba="0.66 0.74 0.95 1"/>
+    </body>
+  </worldbody>
+</mujoco>
