@@ -1,0 +1,25 @@
+{
+  "name": "g1_minimal",
+  "description": "Minimal G1 stickman for quick motion reading.",
+  "line_width": 6,
+  "point_radius": 6,
+  "large_point_radius": 9,
+  "large_points": ["pelvis", "chest", "head"],
+  "points": {
+    "pelvis": {"body": "pelvis"},
+    "chest": {"body": "torso_link", "offset": [0.0, 0.0, 0.18]},
+    "head": {"body": "torso_link", "offset": [0.0, 0.0, 0.35]},
+    "left_hand": {"body": "left_wrist_roll_rubber_hand", "offset": [0.10, 0.0, 0.0]},
+    "right_hand": {"body": "right_wrist_roll_rubber_hand", "offset": [0.10, 0.0, 0.0]},
+    "left_foot": {"body": "left_ankle_roll_link", "offset": [0.03, 0.0, -0.03]},
+    "right_foot": {"body": "right_ankle_roll_link", "offset": [0.03, 0.0, -0.03]}
+  },
+  "connections": [
+    ["head", "chest"],
+    ["chest", "pelvis"],
+    ["chest", "left_hand"],
+    ["chest", "right_hand"],
+    ["pelvis", "left_foot"],
+    ["pelvis", "right_foot"]
+  ]
+}
